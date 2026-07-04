@@ -55,7 +55,8 @@ def delete(request):
         
         # Guard check using the actual session list length
         if 0 <= task_index < len(current_tasks):
-            current_tasks.pop(task_index)  
+            current_tasks.pop(task_index)
+            print (current_tasks)
             
             # FIX: Tell Django to save the deletion change
             request.session.modified = True

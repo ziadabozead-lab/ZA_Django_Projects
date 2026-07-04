@@ -25,7 +25,11 @@ SECRET_KEY = 'django-insecure-732a6^(f24zrv%pgxmx@i3n)ga0_dmjkgim@qpj$7&^i&nqta)
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = [
+    'salute-jokingly-ferret.ngrok-free.dev',
+    'localhost',
+    '127.0.0.1'
+]
 
 
 # Application definition
@@ -52,6 +56,9 @@ MIDDLEWARE = [
     'django.contrib.messages.middleware.MessageMiddleware',
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
 ]
+CSRF_TRUSTED_ORIGINS = [
+    'https://salute-jokingly-ferret.ngrok-free.dev',
+] 
 
 ROOT_URLCONF = 'ZIADProject.urls'
 
