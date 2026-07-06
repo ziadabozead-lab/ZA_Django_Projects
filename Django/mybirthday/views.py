@@ -8,7 +8,7 @@ def birthday_view(request):
     now = datetime.datetime.now()
     
     return render(request, 'mybirthday/mybirthday.html', {
-        'name': 'ziad'.capitalize(),
+        'name': 'ziad '.capitalize(),
         'mybirthday': now.month == 6 and now.day == 8
 
     })
