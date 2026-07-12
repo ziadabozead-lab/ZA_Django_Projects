@@ -34,9 +34,12 @@ INSTALLED_APPS = [
     'django.contrib.auth',
     'django.contrib.contenttypes',
     'django.contrib.sessions',
+    "axes",
     'django.contrib.messages',
     'django.contrib.staticfiles',
     "comments",
+    "accounts",
+    "chat",
 ]
 
 MIDDLEWARE = [
