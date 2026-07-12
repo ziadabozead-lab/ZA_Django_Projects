@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+{% load static %}
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comments</title>
+    <link rel="stylesheet" href="{% static 'comments/styles.css' %}">
+</head>
+<body>
+    <div class="container">
+        <h1>Comments</h1>
+        <form method="post">
+            {% csrf_token %}
+            <input type="text" name="text" placeholder="Write a comment">
+            <button type="submit">Post</button>
+        </form>
+
+        <ul>
+        {% for comment in comments %}
+            <li>{{ comment.text }}</li>
+        {% endfor %}
+        </ul>
+    </div>
+</body>
+</html>
